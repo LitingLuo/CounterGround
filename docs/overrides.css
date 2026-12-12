@@ -1,0 +1,12 @@
+.pulse-box{display:none!important}
+.pipeline>img{max-height:330px;opacity:.46;display:block}
+.pipeline-line{display:none!important}
+.pipeline-steps{margin-top:24px!important}
+.task-family{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-content:center;background:#dbe5d9;border-radius:10px;padding:12px;min-height:330px}
+.family-card{position:relative;background:#b9c9b9;border-radius:7px;overflow:hidden;min-height:145px}
+.family-card canvas{display:block;width:100%;height:auto}
+.family-card span{position:absolute;left:7px;bottom:7px;background:var(--dark);color:var(--lime);padding:4px 7px;border-radius:4px;font-size:.58rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.family-card.null-card{background:#1b3028;color:#b9c9bd;display:flex;align-items:center;justify-content:center}
+.family-card.null-card span{position:static;background:transparent;color:var(--lime)}
+@media(max-width:900px){.task-family{min-height:260px}}
+@media(max-width:560px){.task-family{grid-template-columns:1fr 1fr;min-height:220px;padding:8px;gap:7px}.family-card{min-height:105px}}
