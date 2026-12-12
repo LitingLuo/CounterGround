@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CounterGround: Measuring Target-Set Robustness in Visual Grounding" />
+  <title>CounterGround — Target-Set Robustness in Visual Grounding</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav shell">
+    <a class="brand" href="#top">CounterGround</a>
+    <nav><a href="#about">About</a><a href="#tasks">Tasks</a><a href="#examples">Examples</a><a href="#resources">Resources</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="eyebrow">VISUAL GROUNDING BENCHMARK</div>
+      <h1>When Conditions Change:<br /><span>Measuring Target-Set Robustness in Visual Grounding</span></h1>
+      <p class="lead">CounterGround evaluates whether a model follows the complete visual and linguistic conditions that determine a referent—and updates its entire target set when those conditions change.</p>
+      <p class="authors">Authors and affiliations will appear with the paper.</p>
+      <div class="actions">
+        <a class="button primary" href="#resources">Explore resources <span>↘</span></a>
+        <a class="button" href="https://github.com/LitingLuo/CounterGround">Code</a>
+        <a class="button" href="https://huggingface.co/datasets/seebreezebubble/CounterGround">Dataset</a>
+        <a class="button" href="https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B">Model</a>
+        <span class="button disabled">Paper coming soon</span>
+      </div>
+      <div class="hero-art">
+        <div class="art-label">Matched family · controlled intervention</div>
+        <div class="art-grid"><img src="../data_demo/images/2370428.jpg" alt="A visual grounding example" /><div class="art-copy"><span class="pill">same image</span><strong>Condition following</strong><p>A correct answer is not only the right object. It is the complete, ordered set of boxes required by the query.</p></div></div>
+      </div>
+    </section>
+
+    <section id="about" class="section shell two-col">
+      <div><div class="eyebrow">THE IDEA</div><h2>Grounding should survive a condition change.</h2></div>
+      <div><p>Existing evaluations usually score image–query pairs independently. That can hide whether a model used the decisive evidence, rejected an impossible combination, or changed the number and order of its predictions.</p><p>CounterGround builds matched families: one source sample gives rise to controlled reference and challenge cases. The correct target set may stay the same, switch to another object, change cardinality or order, or become empty.</p></div>
+    </section>
+
+    <section id="protocol" class="section dark">
+      <div class="shell"><div class="eyebrow">FAMILY-LEVEL PROTOCOL</div><h2>One family, many controlled decisions.</h2>
+        <div class="flow"><div><b>01</b><strong>Original family</strong><span>shared source image and target candidates</span></div><i>→</i><div><b>02</b><strong>Condition change</strong><span>image-side or query-side intervention</span></div><i>→</i><div><b>03</b><strong>Target-set prediction</strong><span>ordered boxes or an explicit empty output</span></div><i>→</i><div><b>04</b><strong>Strict evaluation</strong><span>every member must be correct for Family ACC</span></div></div>
+      </div>
+    </section>
+
+    <section id="tasks" class="section shell"><div class="eyebrow">FIVE CAPABILITIES</div><h2>What changes—and what must remain stable.</h2><div class="task-grid">
+      <article><span class="task-no">01</span><h3>Attribute</h3><p>Follow material or appearance conditions instead of stopping at category-level plausibility.</p><code>positive · edited · null</code></article>
+      <article><span class="task-no">02</span><h3>Quantity</h3><p>Return the requested number of instances in the specified left-to-right order.</p><code>smaller · equal · larger</code></article>
+      <article><span class="task-no">03</span><h3>Disambiguation</h3><p>Bind all conditions to one candidate rather than mixing cues across objects.</p><code>easy · same target · other target · null</code></article>
+      <article><span class="task-no">04</span><h3>Spatial</h3><p>Reason over anchor-conditioned relations and reject an unsatisfied relation.</p><code>easy · hard · null</code></article>
+      <article><span class="task-no">05</span><h3>Language</h3><p>Preserve the target set across English, Chinese, German, and Japanese queries.</p><code>same evidence · different language</code></article>
+    </div></section>
+
+    <section id="examples" class="section examples"><div class="shell"><div class="eyebrow">QUALITATIVE EXAMPLES</div><h2>See the target set, not just a single box.</h2><div class="example-layout"><div class="canvas-wrap"><canvas id="example-canvas" aria-label="Selected CounterGround example"></canvas></div><div class="example-info"><div class="example-tabs" id="example-tabs"></div><span class="pill" id="example-task"></span><h3 id="example-title"></h3><p id="example-query"></p><div class="box-note"><span></span><p id="example-boxes"></p></div></div></div></div></section>
+
+    <section class="section shell results"><div class="eyebrow">BENCHMARK AT A GLANCE</div><h2>Case accuracy can overstate grounding reliability.</h2><div class="stat-grid"><div><strong>13,760</strong><span>cases</span></div><div><strong>3,844</strong><span>families</span></div><div><strong>3,714</strong><span>unique images</span></div><div><strong>303</strong><span>complete Test families</span></div></div><div class="result-callout"><div><span>External systems</span><strong>57.20% → 40.37%</strong><small>average five-task macro accuracy from positive to counterfactual cases</small></div><div><span>Short-CoT adapted model</span><strong>52.15%</strong><small>macro Family ACC, compared with 30.32% for Qwen3-VL-8B</small></div></div></section>
+
+    <section id="resources" class="section resource-section"><div class="shell"><div class="eyebrow">OPEN RESOURCES</div><h2>Start with the artifact you need.</h2><div class="resource-grid"><a href="https://github.com/LitingLuo/CounterGround"><span>01 · CODE</span><strong>Inference & evaluation</strong><small>Public scripts and compact demo</small></a><a href="https://huggingface.co/datasets/seebreezebubble/CounterGround"><span>02 · DATASET</span><strong>CounterGround</strong><small>Cases, families, and image parquet files</small></a><a href="https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B"><span>03 · MODEL</span><strong>Qwen3-VL-8B LoRA</strong><small>Short-CoT adapter for the main result</small></a><div class="resource-disabled"><span>04 · PAPER</span><strong>Coming soon</strong><small>arXiv link will be added here</small></div></div></div></section>
+
+    <section class="section shell cite"><div class="two-col"><div><div class="eyebrow">CITATION</div><h2>Paper coming soon.</h2></div><pre>@inproceedings{counterground,
+  title={When Conditions Change: Measuring Target-Set Robustness in Visual Grounding},
+  author={Anonymous},
+  year={2026}
+}</pre></div><p class="license">Code is released under Apache-2.0. The dataset, demo images, and base model retain their respective source licenses.</p></section>
+  </main>
+  <footer class="footer"><div class="shell"><span>CounterGround</span><span>Visual grounding under controlled change</span><a href="https://github.com/LitingLuo/CounterGround">GitHub ↗</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,14 +1,29 @@
-# CounterGround: Visual Grounding Benchmark
+# CounterGround: Visual Grounding under Controlled Change
 
-This repository contains the public inference and evaluation code for
-CounterGround, together with a compact demo subset. It does not contain the
-full benchmark, model weights, training checkpoints, or private experiment
-results.
+[![Project Page](https://img.shields.io/badge/project-page-1d6b55)](https://litingluo.github.io/CounterGround/)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97-dataset-yellow)](https://huggingface.co/datasets/seebreezebubble/CounterGround)
+[![Model](https://img.shields.io/badge/%F0%9F%A4%97-model-yellow)](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B)
 
-## Resources
+**[Project page](https://litingluo.github.io/CounterGround/) · [Dataset](https://huggingface.co/datasets/seebreezebubble/CounterGround) · [Short-CoT model](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B) · Paper: coming soon**
 
-- Dataset: [seebreezebubble/CounterGround](https://huggingface.co/datasets/seebreezebubble/CounterGround)
-- Main Short-CoT LoRA adapter: [seebreezebubble/CounterGround-Qwen3-VL-8B](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B)
+CounterGround is a family-level visual grounding benchmark for measuring whether a model follows the complete visual and linguistic conditions that determine a referent. Instead of scoring image–query pairs in isolation, it constructs matched families whose target set may remain stable, rebind to another object, change cardinality or order, or become empty after a controlled intervention.
+
+The repository contains public inference and evaluation code and a compact demo subset. It does **not** contain the full benchmark, model weights, training checkpoints, or private experiment results.
+
+## Highlights
+
+- 13,760 cases organized into 3,844 matched families and 3,714 unique images.
+- Five tasks: Attribute, Quantity, Disambiguation, Spatial, and Language.
+- Strict family-level evaluation in addition to case-level accuracy.
+- A Short-CoT LoRA adaptation of Qwen3-VL-8B-Instruct for the main result.
+
+## Tasks
+
+CounterGround tests attribute following, quantity and ordering, multi-condition disambiguation, anchor-conditioned spatial reasoning, and language variation under fixed visual evidence. See the [project page](https://litingluo.github.io/CounterGround/) for interactive examples.
+
+## Dataset and model
+
+The full public dataset is available at [seebreezebubble/CounterGround](https://huggingface.co/datasets/seebreezebubble/CounterGround). The main Short-CoT adapter is available at [seebreezebubble/CounterGround-Qwen3-VL-8B](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B). The adapter requires the public `Qwen/Qwen3-VL-8B-Instruct` base model and does not redistribute it.
 
 ## Setup
 
@@ -18,11 +33,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-The demo data are intentionally small. Full benchmark data and model weights
-are distributed through the Hugging Face repositories above. Base models remain
-subject to their original licenses and terms.
-
-## Run the demo
+## Run the compact demo
 
 Validate the included data without loading a model:
 
@@ -35,18 +46,35 @@ python -m script.exp.run_benchmark \
   --validate-data
 ```
 
-For model inference, pass a local base-model directory with `--model-path`.
-For a PEFT adapter, also pass `--adapter-path` as supported by the model
-runner. The Qwen3-VL model family is handled by `script/model/qwen3_vl.py`.
+For model inference, pass a local base-model directory with `--model-path`. For a PEFT adapter, pass `--adapter-path` as supported by the model runner. The demo is intentionally small and is not the complete benchmark.
 
-## Citation and external resources
+## Evaluation protocol
 
-Please cite the CounterGround paper and the Qwen/Gemma model papers when using
-this code. Demo images and any external benchmark resources retain the terms of
-their original sources; consult the accompanying paper and source repositories
-before redistribution.
+The Test split contains 1,024 cases from 303 complete families. A non-empty case is correct only when the predicted boxes have the correct cardinality, order, and IoU@0.5 matches. An empty case requires the canonical empty prediction. Strict Family ACC counts a family as correct only when every matched member is correct.
+
+## Repository layout
+
+```text
+script/       inference, model runners, and evaluation code
+data_demo/    compact public demo images and JSON examples
+tests/        parser and smoke tests
+docs/         GitHub Pages project website
+```
+
+## Paper
+
+The arXiv paper link will be added when the paper is publicly available.
+
+## Citation
+
+```bibtex
+@inproceedings{counterground,
+  title={When Conditions Change: Measuring Target-Set Robustness in Visual Grounding},
+  author={Anonymous},
+  year={2026}
+}
+```
 
 ## License
 
-The code in this repository is released under Apache-2.0. External models and
-demo data may have separate licenses and are not relicensed by this repository.
+The code in this repository is released under Apache-2.0. The demo images, full dataset, base models, and external benchmark resources retain their original licenses and terms.
