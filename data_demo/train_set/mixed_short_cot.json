@@ -1,0 +1,674 @@
+[
+  {
+    "case_id": "disambiguation_000032_easy_1",
+    "task": "disambiguation",
+    "object": "computer",
+    "variant": "easy",
+    "split": "train",
+    "image_path": "images/2368033.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the computer with the large upright screen",
+    "answer_bboxes": [
+      [
+        29,
+        63,
+        183,
+        201
+      ]
+    ],
+    "short_reasoning": "A matching computer must have a large vertical display rather than a low, angled screen. The left desktop computer is the only visible computer satisfying the complete condition. The matching target should be returned."
+  },
+  {
+    "case_id": "quantity_count_extend_000624_equal",
+    "task": "quantity_count",
+    "object": "woman",
+    "variant": "equal",
+    "split": "train",
+    "image_path": "images/2368289.jpg",
+    "width": 500,
+    "height": 500,
+    "query": "Locate the 4 women from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        4,
+        125,
+        124,
+        185
+      ],
+      [
+        5,
+        124,
+        224,
+        173
+      ],
+      [
+        283,
+        110,
+        106,
+        177
+      ],
+      [
+        344,
+        110,
+        151,
+        251
+      ]
+    ],
+    "short_reasoning": "The query asks for 4 visible instances of woman in left-to-right order. The requested count equals the visible matching count, so all 4 matching instances should be returned."
+  },
+  {
+    "case_id": "language_grounding_clean_000784",
+    "task": "language_grounding",
+    "object": "kleine Plastikflasche mit grünem Etikett",
+    "variant": "negative German",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-003554__000000573924.jpg",
+    "width": 375,
+    "height": 500,
+    "query": "Lokalisieren Sie kleine Plastikflasche mit grünem Etikett.",
+    "answer_bboxes": [
+      [
+        255.00000000000003,
+        365.0,
+        26.249999999999982,
+        35.00000000000003
+      ]
+    ],
+    "short_reasoning": "The query specifies Lokalisieren Sie kleine Plastikflasche mit grünem Etikett. A small bottle with a green label is visible on the right side of the sink counter, beside the faucet area. The matching region should be returned."
+  },
+  {
+    "case_id": "disambiguation_000261_easy_1",
+    "task": "disambiguation",
+    "object": "umbrella",
+    "variant": "easy",
+    "split": "train",
+    "image_path": "images/2405769.jpg",
+    "width": 500,
+    "height": 500,
+    "query": "locate the umbrella with the very large dark canopy across the top of the image",
+    "answer_bboxes": [
+      [
+        33,
+        29,
+        440,
+        279
+      ]
+    ],
+    "short_reasoning": "Size, dark color, and placement across the upper image distinguish the target. The upper dark umbrella is the only visible umbrella satisfying all conditions. The matching target should be returned."
+  },
+  {
+    "case_id": "quantity_count_extend_000898_smaller",
+    "task": "quantity_count",
+    "object": "boy",
+    "variant": "smaller",
+    "split": "train",
+    "image_path": "images/2348450.jpg",
+    "width": 333,
+    "height": 500,
+    "query": "Locate the 1 boy from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        46,
+        86,
+        121,
+        321
+      ]
+    ],
+    "short_reasoning": "The query asks for 1 visible instances of boy in left-to-right order. More matching instances of boy are visible than requested, so only the first 1 should be returned."
+  },
+  {
+    "case_id": "language_grounding_clean_000809",
+    "task": "language_grounding",
+    "object": "green cap",
+    "variant": "positive English",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-003615__000000455776.jpg",
+    "width": 337,
+    "height": 500,
+    "query": "Locate the green cap.",
+    "answer_bboxes": [
+      [
+        109.79459999999999,
+        145.0,
+        50.01080000000001,
+        50.000000000000014
+      ]
+    ],
+    "short_reasoning": "The query specifies the green cap. A green baseball cap is visible at the upper center of the player. The matching region should be returned."
+  },
+  {
+    "case_id": "quantity_count_extra_009480_smaller",
+    "task": "quantity_count",
+    "object": "computer",
+    "variant": "smaller",
+    "split": "train",
+    "image_path": "images/2344755.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the 2 computers from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        128,
+        71,
+        109,
+        85
+      ],
+      [
+        201,
+        69,
+        86,
+        65
+      ]
+    ],
+    "short_reasoning": "The query asks for 2 visible instances of computer in left-to-right order. More matching instances of computer are visible than requested, so only the first 2 should be returned."
+  },
+  {
+    "case_id": "language_grounding_marked_balanced_max_000074_pos_en",
+    "task": "language_grounding",
+    "object": "white glaze dispensing unit",
+    "variant": "positive English",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-000745__000000448876.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the white glaze dispensing unit.",
+    "answer_bboxes": [
+      [
+        145.0,
+        116.25,
+        165.0,
+        165.0
+      ]
+    ],
+    "short_reasoning": "The query specifies the white glaze dispensing unit. A rectangular white machine housing sits over the conveyor and has a flexible tube connected at its top. The matching region should be returned."
+  },
+  {
+    "case_id": "language_grounding_marked_balanced_max_000651_neg_de",
+    "task": "language_grounding",
+    "object": "mobile phone display",
+    "variant": "negative German",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-002479__000000027517.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Lokalisiere diesen Bereich: Beleuchtetes Display eines alten Motorola Klapphandys, das eine mobile Webseite anzeigt",
+    "answer_bboxes": [
+      [
+        322.5,
+        37.5,
+        104.99999999999999,
+        105.00000000000001
+      ]
+    ],
+    "short_reasoning": "The query specifies Beleuchtetes Display eines alten Motorola Klapphandys, das eine mobile Webseite anzeigt. The upper half of the phone contains a bright rectangular screen showing lines of mobile webpage text. The matching region should be returned."
+  },
+  {
+    "case_id": "disambiguation_000583_complex_other_target_1",
+    "task": "disambiguation",
+    "object": "people",
+    "variant": "complex_other_target",
+    "split": "train",
+    "image_path": "images/2322454.jpg",
+    "width": 500,
+    "height": 335,
+    "query": "locate the person with a striped shirt and bangs covering part of the face",
+    "answer_bboxes": [
+      [
+        218,
+        50,
+        90,
+        211
+      ]
+    ],
+    "short_reasoning": "Both the striped shirt and face-covering bangs are required together. This woman is the only visible person satisfying both required conditions. The matching target should be returned."
+  },
+  {
+    "case_id": "disambiguation_000223_complex_same_target_2",
+    "task": "disambiguation",
+    "object": "woman",
+    "variant": "complex_same_target",
+    "split": "train",
+    "image_path": "images/2357695.jpg",
+    "width": 374,
+    "height": 500,
+    "query": "locate the woman with light hair and a hand near her face, without a white handbag on her lap",
+    "answer_bboxes": [
+      [
+        0,
+        89,
+        86,
+        410
+      ]
+    ],
+    "short_reasoning": "All three conditions must apply to the same woman. The left standing woman is the only visible woman satisfying the full query. The matching target should be returned."
+  },
+  {
+    "case_id": "quantity_count_extra_000944_smaller",
+    "task": "quantity_count",
+    "object": "helmet",
+    "variant": "smaller",
+    "split": "train",
+    "image_path": "images/2413717.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the 1 helmet from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        156,
+        52,
+        32,
+        36
+      ]
+    ],
+    "short_reasoning": "The query asks for 1 visible instances of helmet in left-to-right order. More matching instances of helmet are visible than requested, so only the first 1 should be returned."
+  },
+  {
+    "case_id": "disambiguation_000779_easy_1",
+    "task": "disambiguation",
+    "object": "fence",
+    "variant": "easy",
+    "split": "train",
+    "image_path": "images/2370223.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the fence with tall gray metal panels along the left side",
+    "answer_bboxes": [
+      [
+        39,
+        113,
+        204,
+        209
+      ]
+    ],
+    "short_reasoning": "A matching fence must be a left-side structure made of tall gray metal panels. The left-side metal-panel fence is the only visible fence satisfying all required conditions. The matching target should be returned."
+  },
+  {
+    "case_id": "disambiguation_000733_easy_2",
+    "task": "disambiguation",
+    "object": "woman",
+    "variant": "easy",
+    "split": "train",
+    "image_path": "images/1592110.jpg",
+    "width": 1024,
+    "height": 682,
+    "query": "locate the woman in a white hoodie holding a glass in front",
+    "answer_bboxes": [
+      [
+        25,
+        175,
+        376,
+        428
+      ]
+    ],
+    "short_reasoning": "A match must satisfy the white-hoodie, glass-holding, and front-position conditions together. The left woman is the only visible woman satisfying all required conditions. The matching target should be returned."
+  },
+  {
+    "case_id": "spatial_uncommon_000375_hard",
+    "task": "spatial",
+    "object": "cup",
+    "variant": "hard",
+    "split": "train",
+    "image_path": "images/2368423.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the cup above the small bowl.",
+    "answer_bboxes": [
+      [
+        109,
+        231,
+        76,
+        106
+      ]
+    ],
+    "short_reasoning": "The target is the cup, and the small white bowl is the anchor. The cup is visibly higher in the scene than the small bowl. The matching object should be returned."
+  },
+  {
+    "case_id": "attribute_000642_positive_original_img",
+    "task": "attribute",
+    "object": "vase",
+    "variant": "positive_original_img",
+    "split": "train",
+    "image_path": "images/1592737.jpg",
+    "width": 1024,
+    "height": 678,
+    "query": "Locate the glass vase to the left of the water bottles.",
+    "answer_bboxes": [
+      [
+        469,
+        340,
+        72,
+        116
+      ]
+    ],
+    "short_reasoning": "The query asks for a vase with the attribute \"glass\" to the left of the water bottles. A visible vase to the left of the water bottles has the requested attribute \"glass\". The matching object should be returned."
+  },
+  {
+    "case_id": "quantity_count_extra_001583_smaller",
+    "task": "quantity_count",
+    "object": "drawer",
+    "variant": "smaller",
+    "split": "train",
+    "image_path": "images/2315377.jpg",
+    "width": 375,
+    "height": 500,
+    "query": "Locate the 1 drawer from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        175,
+        296,
+        82,
+        40
+      ]
+    ],
+    "short_reasoning": "The query asks for 1 visible instances of drawer in left-to-right order. More matching instances of drawer are visible than requested, so only the first 1 should be returned."
+  },
+  {
+    "case_id": "quantity_count_extend_000526_larger",
+    "task": "quantity_count",
+    "object": "bottle",
+    "variant": "larger",
+    "split": "train",
+    "image_path": "images/2374904.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the 4 bottles from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        100,
+        5,
+        109,
+        360
+      ],
+      [
+        250,
+        7,
+        100,
+        357
+      ]
+    ],
+    "short_reasoning": "The query asks for 4 visible instances of bottle in left-to-right order. Only 2 matching instances of bottle are visible, so all visible matches should be returned."
+  },
+  {
+    "case_id": "spatial_uncommon_000581_easy",
+    "task": "spatial",
+    "object": "backpack",
+    "variant": "easy",
+    "split": "train",
+    "image_path": "images/2320819.jpg",
+    "width": 500,
+    "height": 334,
+    "query": "Locate the backpack on the person's back.",
+    "answer_bboxes": [
+      [
+        100,
+        94,
+        51,
+        71
+      ]
+    ],
+    "short_reasoning": "The target is the backpack carried on the person's back. A light-colored backpack is visibly positioned behind the person's torso, with straps over the shoulders. The matching object should be returned."
+  },
+  {
+    "case_id": "quantity_count_extend_000862_larger",
+    "task": "quantity_count",
+    "object": "bag",
+    "variant": "larger",
+    "split": "train",
+    "image_path": "images/2343010.jpg",
+    "width": 297,
+    "height": 500,
+    "query": "Locate the 3 bags from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        0,
+        83,
+        159,
+        189
+      ],
+      [
+        127,
+        0,
+        160,
+        115
+      ]
+    ],
+    "short_reasoning": "The query asks for 3 visible instances of bag in left-to-right order. Only 2 matching instances of bag are visible, so all visible matches should be returned."
+  },
+  {
+    "case_id": "language_grounding_marked_balanced_max_000348_pos_en",
+    "task": "language_grounding",
+    "object": "blue formal necktie",
+    "variant": "positive English",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-003265__000000022371.jpg",
+    "width": 425,
+    "height": 282,
+    "query": "Locate the blue formal necktie.",
+    "answer_bboxes": [
+      [
+        126.3525,
+        132.54,
+        112.79499999999999,
+        112.80000000000001
+      ]
+    ],
+    "short_reasoning": "The query specifies the blue formal necktie. A dark blue tie hangs vertically from the collar at the center of his torso. The matching region should be returned."
+  },
+  {
+    "case_id": "quantity_count_extend_000747_equal",
+    "task": "quantity_count",
+    "object": "jacket",
+    "variant": "equal",
+    "split": "train",
+    "image_path": "images/2324887.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the 3 jackets from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        0,
+        144,
+        168,
+        187
+      ],
+      [
+        334,
+        129,
+        109,
+        150
+      ],
+      [
+        435,
+        165,
+        64,
+        168
+      ]
+    ],
+    "short_reasoning": "The query asks for 3 visible instances of jacket in left-to-right order. The requested count equals the visible matching count, so all 3 matching instances should be returned."
+  },
+  {
+    "case_id": "language_grounding_marked_balanced_max_000627_neg_de",
+    "task": "language_grounding",
+    "object": "crumpled aluminum foil sheet",
+    "variant": "negative German",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-001820__000000043957.jpg",
+    "width": 433,
+    "height": 500,
+    "query": "Lokalisiere diesen Bereich: Glänzende, zerknitterte silberne Alufolie, die unter dem gebackenen Kuchenlaib ausgelegt ist.",
+    "answer_bboxes": [
+      [
+        25.98,
+        290.0,
+        381.03999999999996,
+        105.00000000000004
+      ]
+    ],
+    "short_reasoning": "The query specifies Glänzende, zerknitterte silberne Alufolie, die unter dem gebackenen Kuchenlaib ausgelegt ist.. A broad silver, wrinkled sheet is visible beneath the golden cake loaf, extending across the image width. The matching region should be returned."
+  },
+  {
+    "case_id": "quantity_count_extra_000281_larger",
+    "task": "quantity_count",
+    "object": "garage door",
+    "variant": "larger",
+    "split": "train",
+    "image_path": "images/2395575.jpg",
+    "width": 500,
+    "height": 500,
+    "query": "Locate the 4 garage doors from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        76,
+        209,
+        60,
+        99
+      ],
+      [
+        341,
+        192,
+        137,
+        186
+      ]
+    ],
+    "short_reasoning": "The query asks for 4 visible instances of garage door in left-to-right order. Only 2 matching instances of garage door are visible, so all visible matches should be returned."
+  },
+  {
+    "case_id": "quantity_count_extend_000926_larger",
+    "task": "quantity_count",
+    "object": "man",
+    "variant": "larger",
+    "split": "train",
+    "image_path": "images/2351502.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the 3 men from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        37,
+        0,
+        194,
+        375
+      ],
+      [
+        122,
+        69,
+        234,
+        306
+      ]
+    ],
+    "short_reasoning": "The query asks for 3 visible instances of man in left-to-right order. Only 2 matching instances of man are visible, so all visible matches should be returned."
+  },
+  {
+    "case_id": "attribute_000271_positive_original_img",
+    "task": "attribute",
+    "object": "bag",
+    "variant": "positive_original_img",
+    "split": "train",
+    "image_path": "images/2316747.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the plastic bag to the left of the laptop.",
+    "answer_bboxes": [
+      [
+        154,
+        245,
+        67,
+        50
+      ]
+    ],
+    "short_reasoning": "The query asks for a bag with the attribute \"plastic\" to the left of the laptop. A visible bag to the left of the laptop has the requested attribute \"plastic\". The matching object should be returned."
+  },
+  {
+    "case_id": "language_grounding_marked_balanced_max_000290_pos_en",
+    "task": "language_grounding",
+    "object": "full beer glass",
+    "variant": "positive English",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-002300__COCO_train2014_000000533220.jpg",
+    "width": 640,
+    "height": 427,
+    "query": "Locate the full beer glass.",
+    "answer_bboxes": [
+      [
+        332.736,
+        264.74,
+        102.528,
+        102.47999999999999
+      ]
+    ],
+    "short_reasoning": "The query specifies the full beer glass. Two tall beer glasses are on the center-right table; the glass nearer the woman contains beer up to a higher level and appears full. The matching region should be returned."
+  },
+  {
+    "case_id": "language_grounding_clean_000194",
+    "task": "language_grounding",
+    "object": "喷雾瓶",
+    "variant": "negative Chinese",
+    "split": "train",
+    "image_path": "images/culture-mdvp-v2-2k-local-001209__000000520485.jpg",
+    "width": 640,
+    "height": 428,
+    "query": "定位喷雾瓶。",
+    "answer_bboxes": [
+      [
+        278.272,
+        59.92000000000001,
+        64.256,
+        64.19999999999999
+      ]
+    ],
+    "short_reasoning": "The query specifies 定位喷雾瓶。. A small upright metallic spray bottle stands on the rear ledge, beside the decorative plant container. The matching region should be returned."
+  },
+  {
+    "case_id": "spatial_uncommon_000263_easy",
+    "task": "spatial",
+    "object": "bag",
+    "variant": "easy",
+    "split": "train",
+    "image_path": "images/1550.jpg",
+    "width": 640,
+    "height": 480,
+    "query": "Locate the bag to the right of the clock.",
+    "answer_bboxes": [
+      [
+        374,
+        186,
+        134,
+        90
+      ]
+    ],
+    "short_reasoning": "The target is the light-colored bag immediately right of the clock. The bag occupies the area directly to the right of the clock on the dresser top. The matching object should be returned."
+  },
+  {
+    "case_id": "quantity_count_extra_000387_larger",
+    "task": "quantity_count",
+    "object": "bottle",
+    "variant": "larger",
+    "split": "train",
+    "image_path": "images/2365361.jpg",
+    "width": 500,
+    "height": 334,
+    "query": "Locate the 4 bottles from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        409,
+        65,
+        31,
+        100
+      ],
+      [
+        439,
+        90,
+        25,
+        80
+      ],
+      [
+        465,
+        67,
+        34,
+        107
+      ]
+    ],
+    "short_reasoning": "The query asks for 4 visible instances of bottle in left-to-right order. Only 3 matching instances of bottle are visible, so all visible matches should be returned."
+  }
+]
