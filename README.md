@@ -39,18 +39,6 @@ For model inference, pass a local base-model directory with `--model-path`.
 For a PEFT adapter, also pass `--adapter-path` as supported by the model
 runner. The Qwen3-VL model family is handled by `script/model/qwen3_vl.py`.
 
-## Gemma output format
-
-Gemma is prompted to return only a JSON array of normalized boxes:
-
-```json
-[[x1, y1, x2, y2]]
-```
-
-The parser also accepts a fenced JSON block, an `<answer>...</answer>` block,
-or a short textual prefix/suffix, and normalizes all of them to the same
-bounding-box representation. Coordinates are normalized to 0--1000.
-
 ## Citation and external resources
 
 Please cite the CounterGround paper and the Qwen/Gemma model papers when using
