@@ -4,7 +4,7 @@
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97-dataset-yellow)](https://huggingface.co/datasets/seebreezebubble/CounterGround)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97-model-yellow)](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B)
 
-**[Project page](https://litingluo.github.io/CounterGround/) · [Dataset](https://huggingface.co/datasets/seebreezebubble/CounterGround) · [Short-CoT model](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B) · Paper: coming soon**
+**[Project page](https://litingluo.github.io/CounterGround/) · [Dataset](https://huggingface.co/datasets/seebreezebubble/CounterGround) · [Short-CoT model](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B) · [Paper](http://arxiv.org/abs/2612.19959)
 
 CounterGround is a family-level visual grounding benchmark for measuring whether a model follows the complete visual and linguistic conditions that determine a referent. Instead of scoring image–query pairs in isolation, it constructs matched families whose target set may remain stable, rebind to another object, change cardinality or order, or become empty after a controlled intervention.
 
