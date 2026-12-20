@@ -3,6 +3,7 @@
 [![Project Page](https://img.shields.io/badge/project-page-1d6b55)](https://litingluo.github.io/CounterGround/)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97-dataset-yellow)](https://huggingface.co/datasets/seebreezebubble/CounterGround)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97-model-yellow)](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.19959-b31b1b)](https://arxiv.org/abs/2612.19959)
 
 **[Project page](https://litingluo.github.io/CounterGround/) · [Dataset](https://huggingface.co/datasets/seebreezebubble/CounterGround) · [Short-CoT model](https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B) · [Paper](https://arxiv.org/abs/2612.19959)**
 
