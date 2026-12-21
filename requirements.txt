@@ -1,0 +1,11 @@
+torch
+torchvision
+accelerate
+pillow
+tqdm
+numpy
+peft
+openai
+timm
+einops
+sentencepiece

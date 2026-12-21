@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CounterGround: Measuring Target-Set Robustness in Visual Grounding">
+  <title>CounterGround — Target-Set Robustness in Visual Grounding</title>
+  <link rel="stylesheet" href="style.css?v=brand2">
+  <link rel="stylesheet" href="overrides.css?v=statistics1">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <header class="nav shell"><a class="brand" href="#top"><img src="assets/counterground-emerald.svg" alt="CounterGround" width="186" height="31"></a><nav><a href="#story">Story</a><a href="#tasks">Tasks</a><a href="#statistics">Statistics</a><a href="#resources">Resources</a></nav><a class="nav-code" href="https://github.com/LitingLuo/CounterGround">GitHub ↗</a></header>
+  <main id="top">
+    <section class="hero shell reveal">
+      <div class="hero-copy"><div class="eyebrow">VISUAL GROUNDING · CONDITION FOLLOWING</div><h1>When <em>conditions</em><br>change, does the<br><strong>target set</strong> change?</h1><p class="lead">CounterGround measures whether visual-language models follow the complete conditions that determine a referent—and update every predicted box when those conditions change.</p><p class="authors">Authors and affiliations will appear with the paper.</p><div class="actions"><a class="button lime" href="#resources">Explore the benchmark <b>↓</b></a><a class="button ghost" href="https://github.com/LitingLuo/CounterGround">Code</a><a class="button ghost" href="https://huggingface.co/datasets/seebreezebubble/CounterGround">Dataset</a><a class="button ghost" href="https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B">Model</a><a class="button ghost" href="https://arxiv.org/abs/2612.19959">Paper</a></div></div>
+      <div class="hero-visual"><div class="hero-visual-top"><span>matched family / 01</span><span id="hero-state">reference condition</span></div><div class="hero-image"><img src="assets/teaser.png" alt="CounterGround teaser showing matched grounding cases"><div class="scanline"></div></div><div class="hero-caption"><span>same scene</span><span>controlled intervention</span><span>ordered target set</span></div></div>
+    </section>
+    <section class="ticker"><div><span>COUNTERGROUND</span><i>target-set robustness</i><span>family-level evaluation</span><i>condition following</i><span>COUNTERGROUND</span></div></section>
+    <section id="story" class="section shell story reveal"><div class="section-kicker">01 / THE GAP</div><div class="story-head"><h2>One right box can hide<br><em>the wrong reasoning.</em></h2><p>Most grounding benchmarks score image–query pairs independently. CounterGround keeps matched cases together so we can see whether a model preserves, rebinds, counts, orders, or rejects a target set when one decisive condition changes.</p></div><div class="story-visual"><img src="assets/dataset.png" alt="Representative CounterGround family examples"><div class="story-label label-a">reference<br><b>locate the bear</b></div><div class="story-label label-b">challenge<br><b>rebind / reject / count</b></div></div></section>
+    <section class="section dark protocol reveal"><div class="shell"><div class="section-kicker lime-text">02 / FAMILY PROTOCOL</div><div class="protocol-head"><h2>Evaluate the <em>transition</em>,<br>not just the snapshot.</h2><p>A family contains the controlled variants of one source sample. Strict Family ACC is earned only when every member is predicted correctly.</p></div><div class="pipeline"><img src="assets/pipeline.png" alt="CounterGround construction pipeline"><div class="pipeline-line"></div><div class="pipeline-steps"><div><b>01</b><strong>Source family</strong><small>shared image<br>and candidates</small></div><div><b>02</b><strong>Intervention</strong><small>one decisive<br>condition changes</small></div><div><b>03</b><strong>Target set</strong><small>boxes, order,<br>or empty output</small></div><div><b>04</b><strong>Family ACC</strong><small>all members<br>must be correct</small></div></div></div></div></section>
+    <section id="tasks" class="section tasks reveal"><div class="shell"><div class="section-kicker">03 / FIVE TASKS</div><div class="tasks-head"><h2>What should remain stable?<br><em>What should move?</em></h2><p>Switch tasks to see one complete matched family. The text and images describe the same cases.</p></div><div class="task-switcher"><div class="task-menu" id="task-menu"></div><div class="task-panel" id="task-panel"><div class="task-panel-copy"><span class="task-number" id="task-number"></span><h3 id="task-title"></h3><p id="task-desc"></p><div class="case-copy"><span class="case-label">Query</span><p id="task-query"></p><span class="case-label">Current variant</span><strong id="task-variant"></strong><span class="case-label">Expected behavior</span><strong id="task-behavior"></strong><span class="case-label">Target set</span><strong id="task-box-count"></strong></div><code id="task-variants"></code><div class="task-rule"><span></span><b id="task-rule"></b></div><div class="task-playback"><button id="task-prev" aria-label="Previous task">←</button><button id="task-next" aria-label="Next task">→</button><span id="task-playback-label">auto-plays every 6s</span></div></div><div class="task-family" id="task-family"></div></div></div></div></section>
+    <section id="statistics" class="section statistics" aria-labelledby="statistics-title">
+      <div class="shell">
+        <div class="section-kicker">04 / DATASET STATISTICS</div>
+        <h2 id="statistics-title">Five tasks, <em>3,714 images.</em></h2>
+        <div class="stat-charts">
+          <figure>
+            <a href="assets/dataset_composition.png" target="_blank" rel="noopener" aria-label="View dataset composition at full resolution in a new tab">
+              <img src="assets/dataset_composition.png" width="2600" height="1620" loading="lazy" alt="Five task shares, led by Disambiguation (49.7%) and Quantity (22.7%)">
+              <span>Dataset composition <b aria-hidden="true">↗</b></span>
+            </a>
+            <figcaption>Disambiguation accounts for 49.7% of the 13,760 cases. The inner ring shows task shares and the outer ring shows variants within each task.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/object_category_distribution.png" target="_blank" rel="noopener" aria-label="View object categories at full resolution in a new tab">
+              <img src="assets/object_category_distribution.png" width="2600" height="1696" loading="lazy" alt="Target categories, led by furniture (14.2%), tableware and utensils (11.9%), and people (9.9%)">
+              <span>Object categories <b aria-hidden="true">↗</b></span>
+            </a>
+            <figcaption>Each target label counts once per image. Of 3,714 images, 72 have two labels, giving 3,786 unique image–label pairs.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="section shell results reveal"><div class="section-kicker">05 / RESULTS</div><div class="results-head"><h2>Case accuracy can<br><em>overstate reliability.</em></h2><p>Across external systems, matched counterfactual challenges reveal a consistent drop that independent scoring hides.</p></div><div class="result-image"><img src="assets/results.png" alt="CounterGround benchmark results"></div><div class="numbers"><div><strong data-count="13760">0</strong><span>cases</span></div><div><strong data-count="3844">0</strong><span>families</span></div><div><strong data-count="3714">0</strong><span>unique images</span></div><div><strong data-count="303">0</strong><span>complete Test families</span></div></div><div class="result-quote"><span>positive → counterfactual macro ACC</span><strong>57.20% <i>→</i> 40.37%</strong><small>Short-CoT adaptation raises macro Family ACC from 30.32% to 52.15%.</small></div><div class="cot-image"><img src="assets/cot.png" alt="Short-CoT qualitative comparison"></div></section>
+    <section id="resources" class="section resources reveal"><div class="shell"><div class="section-kicker">06 / OPEN RESOURCES</div><h2>Take the benchmark<br><em>with you.</em></h2><div class="resource-grid"><a href="https://github.com/LitingLuo/CounterGround"><span>01 · CODE ↗</span><strong>Inference & evaluation</strong><small>Public scripts and compact demo</small></a><a href="https://huggingface.co/datasets/seebreezebubble/CounterGround"><span>02 · DATASET ↗</span><strong>CounterGround</strong><small>Cases, families, and image parquet files</small></a><a href="https://huggingface.co/seebreezebubble/CounterGround-Qwen3-VL-8B"><span>03 · MODEL ↗</span><strong>Qwen3-VL-8B LoRA</strong><small>Short-CoT adapter for the main result</small></a><a href="https://arxiv.org/abs/2612.19959">
+  <span>04 · PAPER ↗</span>
+  <strong>When Conditions Change</strong>
+  <small>arXiv:2612.19959</small>
+</a></div></div></section>
+  </main>
+  <footer class="footer"><div class="shell"><span>CounterGround</span><span>Visual grounding under controlled change</span><a href="https://github.com/LitingLuo/CounterGround">GitHub ↗</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+[
+  {
+    "case_id": "spatial_uncommon_000001_easy",
+    "task": "spatial",
+    "object": "bottle",
+    "variant": "easy",
+    "split": "test",
+    "image_path": "images/2412337.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the bottle to the left of the pizza.",
+    "answer_bboxes": [
+      [
+        50,
+        59,
+        63,
+        136
+      ]
+    ]
+  },
+  {
+    "case_id": "spatial_uncommon_000001_hard",
+    "task": "spatial",
+    "object": "bottle",
+    "variant": "hard",
+    "split": "test",
+    "image_path": "images/2412337.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the bottle behind the folded napkin.",
+    "answer_bboxes": [
+      [
+        50,
+        59,
+        63,
+        136
+      ]
+    ]
+  },
+  {
+    "case_id": "spatial_uncommon_000002_easy",
+    "task": "spatial",
+    "object": "laptop",
+    "variant": "easy",
+    "split": "test",
+    "image_path": "images/2410753.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the laptop to the left of the monitor.",
+    "answer_bboxes": [
+      [
+        90,
+        223,
+        89,
+        80
+      ]
+    ]
+  },
+  {
+    "case_id": "spatial_uncommon_000002_hard",
+    "task": "spatial",
+    "object": "laptop",
+    "variant": "hard",
+    "split": "test",
+    "image_path": "images/2410753.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the laptop between the lamp and the monitor.",
+    "answer_bboxes": [
+      [
+        90,
+        223,
+        89,
+        80
+      ]
+    ]
+  },
+  {
+    "case_id": "spatial_uncommon_000006_easy",
+    "task": "spatial",
+    "object": "laptop",
+    "variant": "easy",
+    "split": "test",
+    "image_path": "images/2414796.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the laptop to the left of the monitor.",
+    "answer_bboxes": [
+      [
+        250,
+        114,
+        89,
+        73
+      ]
+    ]
+  },
+  {
+    "case_id": "spatial_uncommon_000006_hard",
+    "task": "spatial",
+    "object": "laptop",
+    "variant": "hard",
+    "split": "test",
+    "image_path": "images/2414796.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the laptop in front of the left speaker.",
+    "answer_bboxes": [
+      [
+        250,
+        114,
+        89,
+        73
+      ]
+    ]
+  },
+  {
+    "case_id": "spatial_uncommon_000008_easy",
+    "task": "spatial",
+    "object": "laptop",
+    "variant": "easy",
+    "split": "test",
+    "image_path": "images/1705.jpg",
+    "width": 800,
+    "height": 606,
+    "query": "Locate the laptop on the desk, to the right of the lamp.",
+    "answer_bboxes": [
+      [
+        222,
+        155,
+        134,
+        113
+      ]
+    ]
+  },
+  {
+    "case_id": "spatial_uncommon_000008_null",
+    "task": "spatial",
+    "object": "laptop",
+    "variant": "null",
+    "split": "test",
+    "image_path": "images/1705.jpg",
+    "width": 800,
+    "height": 606,
+    "query": "Locate the laptop to the right of the lamp and the office chair.",
+    "answer_bboxes": null
+  }
+]

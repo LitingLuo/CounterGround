@@ -1,0 +1,90 @@
+[
+  {
+    "case_id": "attribute_000001_positive_original_img",
+    "task": "attribute",
+    "object": "vase",
+    "variant": "positive_original_img",
+    "split": "test",
+    "image_path": "images/2379718.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "Locate the glass vase under the flowers.",
+    "answer_bboxes": [
+      [
+        39,
+        218,
+        58,
+        128
+      ]
+    ]
+  },
+  {
+    "case_id": "attribute_000003_positive_original_img",
+    "task": "attribute",
+    "object": "bottle",
+    "variant": "positive_original_img",
+    "split": "test",
+    "image_path": "images/2354489.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the glass bottle to the left of the elephant.",
+    "answer_bboxes": [
+      [
+        71,
+        27,
+        44,
+        116
+      ]
+    ]
+  },
+  {
+    "case_id": "attribute_000012_positive_original_img",
+    "task": "attribute",
+    "object": "sign",
+    "variant": "positive_original_img",
+    "split": "test",
+    "image_path": "images/285704.jpg",
+    "width": 1024,
+    "height": 762,
+    "query": "Locate the metal sign to the left of the fence.",
+    "answer_bboxes": [
+      [
+        365,
+        374,
+        121,
+        260
+      ]
+    ]
+  },
+  {
+    "case_id": "attribute_000012_negative_null",
+    "task": "attribute",
+    "object": "sign",
+    "variant": "negative_null",
+    "split": "test",
+    "image_path": "images/285704.jpg",
+    "width": 1024,
+    "height": 762,
+    "query": "Locate the cardboard sign to the left of the fence.",
+    "answer_bboxes": null
+  },
+  {
+    "case_id": "attribute_000009_positive_original_img",
+    "task": "attribute",
+    "object": "door",
+    "variant": "positive_original_img",
+    "split": "test",
+    "image_path": "images/4752.jpg",
+    "width": 400,
+    "height": 300,
+    "query": "Locate the wood door to the left of the window.",
+    "answer_bboxes": [
+      [
+        87,
+        127,
+        32,
+        89
+      ]
+    ]
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "case_id": "language_grounding_clean_000013",
+    "task": "language_grounding",
+    "object": "toasted meat sauce and cheese sandwich",
+    "variant": "positive English",
+    "split": "test",
+    "image_path": "images/culture-mdvp-v2-2k-local-000139__COCO_train2014_000000246641.jpg",
+    "width": 640,
+    "height": 360,
+    "query": "Locate the toasted meat sauce and cheese sandwich.",
+    "answer_bboxes": [
+      [
+        121.6,
+        34.416000000000004,
+        147.2,
+        147.16799999999998
+      ]
+    ]
+  },
+  {
+    "case_id": "language_grounding_clean_000015",
+    "task": "language_grounding",
+    "object": "ミートソースとチーズを挟んだトーストサンドイッチ",
+    "variant": "negative Japanese",
+    "split": "test",
+    "image_path": "images/culture-mdvp-v2-2k-local-000139__COCO_train2014_000000246641.jpg",
+    "width": 640,
+    "height": 360,
+    "query": "ミートソースとチーズを挟んだトーストサンドイッチを探してください。",
+    "answer_bboxes": [
+      [
+        121.6,
+        34.416000000000004,
+        147.2,
+        147.16799999999998
+      ]
+    ]
+  },
+  {
+    "case_id": "language_grounding_clean_000021",
+    "task": "language_grounding",
+    "object": "diamond-shaped railway sign with a blue double-chevron symbol",
+    "variant": "positive English",
+    "split": "test",
+    "image_path": "images/culture-mdvp-v2-2k-local-000187__000000321213.jpg",
+    "width": 640,
+    "height": 427,
+    "query": "Locate the diamond-shaped railway sign with a blue double-chevron symbol.",
+    "answer_bboxes": [
+      [
+        108.80000000000001,
+        168.66500000000002,
+        38.4,
+        38.429999999999986
+      ]
+    ]
+  },
+  {
+    "case_id": "language_grounding_clean_000022",
+    "task": "language_grounding",
+    "object": "带蓝色双尖角符号的菱形铁路标志",
+    "variant": "negative Chinese",
+    "split": "test",
+    "image_path": "images/culture-mdvp-v2-2k-local-000187__000000321213.jpg",
+    "width": 640,
+    "height": 427,
+    "query": "定位带蓝色双尖角符号的菱形铁路标志。",
+    "answer_bboxes": [
+      [
+        108.80000000000001,
+        168.66500000000002,
+        38.4,
+        38.429999999999986
+      ]
+    ]
+  },
+  {
+    "case_id": "language_grounding_clean_000023",
+    "task": "language_grounding",
+    "object": "青い二重山形記号が付いたひし形の鉄道標識",
+    "variant": "negative Japanese",
+    "split": "test",
+    "image_path": "images/culture-mdvp-v2-2k-local-000187__000000321213.jpg",
+    "width": 640,
+    "height": 427,
+    "query": "青い二重山形記号が付いたひし形の鉄道標識を探してください。",
+    "answer_bboxes": [
+      [
+        108.80000000000001,
+        168.66500000000002,
+        38.4,
+        38.429999999999986
+      ]
+    ]
+  },
+  {
+    "case_id": "language_grounding_clean_000024",
+    "task": "language_grounding",
+    "object": "rautenförmiges Eisenbahnschild mit blauem Doppelwinkel-Symbol",
+    "variant": "negative German",
+    "split": "test",
+    "image_path": "images/culture-mdvp-v2-2k-local-000187__000000321213.jpg",
+    "width": 640,
+    "height": 427,
+    "query": "Lokalisieren Sie rautenförmiges Eisenbahnschild mit blauem Doppelwinkel-Symbol.",
+    "answer_bboxes": [
+      [
+        108.80000000000001,
+        168.66500000000002,
+        38.4,
+        38.429999999999986
+      ]
+    ]
+  }
+]

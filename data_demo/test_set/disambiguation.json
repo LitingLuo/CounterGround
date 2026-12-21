@@ -1,0 +1,140 @@
+[
+  {
+    "case_id": "disambiguation_000013_easy_1",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "easy",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear with a woman holding it",
+    "answer_bboxes": [
+      [
+        257,
+        70,
+        212,
+        305
+      ]
+    ]
+  },
+  {
+    "case_id": "disambiguation_000013_easy_2",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "easy",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear sitting upright by the table",
+    "answer_bboxes": [
+      [
+        257,
+        70,
+        212,
+        305
+      ]
+    ]
+  },
+  {
+    "case_id": "disambiguation_000013_complex_same_target_1",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "complex_same_target",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear with a round badge pinned on its ear and a dark nose",
+    "answer_bboxes": [
+      [
+        257,
+        70,
+        212,
+        305
+      ]
+    ]
+  },
+  {
+    "case_id": "disambiguation_000013_complex_same_target_2",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "complex_same_target",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear with a dark nose and without its face pressed down on the tabletop",
+    "answer_bboxes": [
+      [
+        257,
+        70,
+        212,
+        305
+      ]
+    ]
+  },
+  {
+    "case_id": "disambiguation_000013_complex_other_target_1",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "complex_other_target",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear with its muzzle resting on the table edge and one long arm hanging down",
+    "answer_bboxes": [
+      [
+        0,
+        148,
+        232,
+        227
+      ]
+    ]
+  },
+  {
+    "case_id": "disambiguation_000013_complex_other_target_2",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "complex_other_target",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear with pale fur and without a round badge pinned on its ear",
+    "answer_bboxes": [
+      [
+        0,
+        148,
+        232,
+        227
+      ]
+    ]
+  },
+  {
+    "case_id": "disambiguation_000013_null_1",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "null",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear with a round badge pinned on its ear and its muzzle resting on the table edge",
+    "answer_bboxes": null
+  },
+  {
+    "case_id": "disambiguation_000013_null_2",
+    "task": "disambiguation",
+    "object": "bear",
+    "variant": "null",
+    "split": "test",
+    "image_path": "images/2370428.jpg",
+    "width": 500,
+    "height": 375,
+    "query": "locate the bear with a woman holding it and one long arm hanging down",
+    "answer_bboxes": null
+  }
+]

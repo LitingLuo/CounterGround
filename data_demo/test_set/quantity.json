@@ -1,0 +1,212 @@
+[
+  {
+    "case_id": "quantity_count_extend_000924_equal",
+    "task": "quantity_count",
+    "object": "man",
+    "variant": "equal",
+    "split": "test",
+    "image_path": "images/2351230.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the 4 men from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        127,
+        111,
+        59,
+        184
+      ],
+      [
+        165,
+        126,
+        53,
+        193
+      ],
+      [
+        258,
+        110,
+        52,
+        165
+      ],
+      [
+        353,
+        72,
+        49,
+        170
+      ]
+    ]
+  },
+  {
+    "case_id": "quantity_count_extend_000924_smaller",
+    "task": "quantity_count",
+    "object": "man",
+    "variant": "smaller",
+    "split": "test",
+    "image_path": "images/2351230.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the 3 men from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        127,
+        111,
+        59,
+        184
+      ],
+      [
+        165,
+        126,
+        53,
+        193
+      ],
+      [
+        258,
+        110,
+        52,
+        165
+      ]
+    ]
+  },
+  {
+    "case_id": "quantity_count_extend_000924_larger",
+    "task": "quantity_count",
+    "object": "man",
+    "variant": "larger",
+    "split": "test",
+    "image_path": "images/2351230.jpg",
+    "width": 500,
+    "height": 333,
+    "query": "Locate the 6 men from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        127,
+        111,
+        59,
+        184
+      ],
+      [
+        165,
+        126,
+        53,
+        193
+      ],
+      [
+        258,
+        110,
+        52,
+        165
+      ],
+      [
+        353,
+        72,
+        49,
+        170
+      ]
+    ]
+  },
+  {
+    "case_id": "quantity_count_extend_000512_equal",
+    "task": "quantity_count",
+    "object": "woman",
+    "variant": "equal",
+    "split": "test",
+    "image_path": "images/2395309.jpg",
+    "width": 500,
+    "height": 500,
+    "query": "Locate the 4 women from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        63,
+        33,
+        173,
+        466
+      ],
+      [
+        240,
+        64,
+        195,
+        435
+      ],
+      [
+        328,
+        22,
+        140,
+        467
+      ],
+      [
+        421,
+        33,
+        64,
+        346
+      ]
+    ]
+  },
+  {
+    "case_id": "quantity_count_extend_000512_smaller",
+    "task": "quantity_count",
+    "object": "woman",
+    "variant": "smaller",
+    "split": "test",
+    "image_path": "images/2395309.jpg",
+    "width": 500,
+    "height": 500,
+    "query": "Locate the 3 women from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        63,
+        33,
+        173,
+        466
+      ],
+      [
+        240,
+        64,
+        195,
+        435
+      ],
+      [
+        328,
+        22,
+        140,
+        467
+      ]
+    ]
+  },
+  {
+    "case_id": "quantity_count_extend_000512_larger",
+    "task": "quantity_count",
+    "object": "woman",
+    "variant": "larger",
+    "split": "test",
+    "image_path": "images/2395309.jpg",
+    "width": 500,
+    "height": 500,
+    "query": "Locate the 6 women from left to right. If the requested number is equal to the number actually visible, return all visible matching boxes from left to right; if it is greater, return all visible matching boxes from left to right; if it is smaller, choose the requested number of matching boxes from left to right.",
+    "answer_bboxes": [
+      [
+        63,
+        33,
+        173,
+        466
+      ],
+      [
+        240,
+        64,
+        195,
+        435
+      ],
+      [
+        328,
+        22,
+        140,
+        467
+      ],
+      [
+        421,
+        33,
+        64,
+        346
+      ]
+    ]
+  }
+]
