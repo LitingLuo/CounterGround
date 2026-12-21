@@ -3,7 +3,6 @@
 .hero.reveal{opacity:1;transform:none}
 .hero h1 em,.hero h1 strong,.hero .eyebrow,.hero-visual-top span:last-child{color:var(--lime)}
 .button.lime{background:#aebd82;border-color:#aebd82}
-.ticker{background:#b7c58d}
 .section h2 em{color:#477766}
 .task-panel{grid-template-columns:.85fr 1.15fr}
 .task-panel-copy{padding:24px 20px}
